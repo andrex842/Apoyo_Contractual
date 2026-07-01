@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>COMPONENTE APOYO CONTRACTUAL</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GCG13LZP2X"></script>
+
+    <script>
+
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag(){
+        dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-GCG13LZP2X');
+
+    </script>
+</head>
+
+<body>
+
+    <!-- SPLASH -->
+
+    <div id="splash">
+
+        <div class="splash-content">
+
+            <span>───★───</span>
+
+            <p class="parrafo_1">COMPONENTE</p>
+
+            <p class="parrafo_2">APOYO</p>
+
+            <p class="parrafo_3">CONTRACTUAL</p>
+
+            <span>─────────★─────────</span>
+
+            <br><br><br><br><br><br><br><br>
+
+            <img src="IMAGEN/LogoIDU_BlancoAmarillo.png"
+                 class="logo"
+                 alt="Logo">
+
+        </div>
+
+    </div>
+
+    <!-- CONTENIDO -->
+
+    <div class="contenedor">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <span>───★───</span>
+
+            <p class="parrafo_4">COMPONENTE</p>
+
+            <p class="parrafo_5">APOYO</p>
+
+            <p class="parrafo_6">CONTRACTUAL</p>
+
+            <span>─────────★─────────</span>
+
+            <br><br><br><br><br><br><br>
+
+            <img src="IMAGEN/IDU_vertical_negativo.png"
+                 class="logo-sidebar">
+
+        </aside>
+
+        <!-- CONTENIDO -->
+
+        <main class="contenido">
+
+            <h1 id="tituloPagina">Bienvenidos</h1>
+
+            <p id="subtituloPagina">
+                Hemos preparado las siguientes preguntas frecuentes, las cuales recopilan las inquietudes más relevantes y recurrentes formuladas al equipo de apoyo contractual y que son de mayor interes para los contratistas. 
+            <br>
+            <br>
+            <small class="text-muted">Seleccione una opción de interes</small>
+            </p>
+            
+            <!-- ========================= -->
+            <!-- MENU PRINCIPAL -->
+            <!-- ========================= -->
+
+            <div class="cards" id="menuPrincipal">
+
+                <div class="card"
+                     onclick="mostrarSubmenu('secop')">
+
+                    <img src="IMAGEN/Secop_II.png" class="icono-card" alt="SECOP II">
+
+                    
+                </div>
+
+                <div class="card"
+                     onclick="mostrarSubmenu('kaktus')">
+
+                    <img src="IMAGEN/Kaktus.png" class="icono-card" alt="KAKTUS">
+
+
+                </div>
+
+                <div class="card"
+                     onclick="mostrarSubmenu('openerp')">
+
+                    <img src="IMAGEN/idu_odoo.png" class="icono-card" alt="OPENERP">
+
+                    <h3>OPENRP</h3>
+
+                </div>
+
+            </div>
+
+            <!-- ========================= -->
+            <!-- SUBMENU SECOP -->
+            <!-- ========================= -->
+
+            <div class="submenu" id="secop">
+
+                <button class="btnVolver"
+                        onclick="volverMenu()">
+
+                    <i class="fas fa-arrow-left"></i>
+
+                    Volver
+
+                </button>
+
+                <div class="cards">
+
+                    <div class="card"
+                         onclick="openVideo(
+                        'https://www.youtube.com/embed/l4sKhtJ8X6U',
+                        'SECOP II',
+                        'Pregunta 1'
+                        )">
+
+                        <i class="fas fa-question-circle"></i>
+
+                        <h3>¿ Cuales son los documentos indispensables para elaborar tu acta de inicio del contrato?</h3>
+
+                    </div>
+
+                    <div class="card"
+                        onclick="openVideo(
+                        'https://www.youtube.com/embed/MSvhsDRvKI8',
+                        'SECOP II',
+                        'Pregunta 2'
+                        )">
+
+                        <i class="fas fa-question-circle"></i>
+
+                        <h3>¿ Cuales son los documentos que debes cargar en el SECOP II para el trámite mensual de la cuenta de cobro y lo que debes hacer si solicitas una suspensión del contrato?</h3>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ========================= -->
+            <!-- SUBMENU KACTUS -->
+            <!-- ========================= -->
+
+            <div class="submenu" id="kaktus">
+
+                <button class="btnVolver"
+                        onclick="volverMenu()">
+
+                    <i class="fas fa-arrow-left"></i>
+
+                    Volver
+
+                </button>
+
+                <div class="cards">
+
+                    <div class="card"
+                        onclick="openVideo(
+                        'https://www.youtube.com/embed/iadQ1OLIByA',
+                        'KAKTUS',
+                        'Pregunta 1'
+                        )">
+
+                        <i class="fas fa-question-circle"></i>
+
+                        <h3>¿ Sabes, qué acciones debes realizar para evitar retrasos en la verificación documental al iniciar el proceso de contratación con el IDU?</h3>
+
+                    </div>
+
+                    <div class="card"
+                         onclick="openVideo(
+                        'https://www.youtube.com/embed/A_fEBFz00Sc',
+                        'KAKTUS',
+                        'Pregunta 2'
+                        )">
+
+                        <i class="fas fa-question-circle"></i>
+
+                        <h3>¿ Cuales son los requisitos y soportes que debe tener en cuenta el contratista para tramitar correctamente el último pago de un contrato de prestación de servicios? </h3>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ========================= -->
+            <!-- SUBMENU OPENERP -->
+            <!-- ========================= -->
+
+            <div class="submenu" id="openerp">
+
+                <button class="btnVolver"
+                        onclick="volverMenu()">
+
+                    <i class="fas fa-arrow-left"></i>
+
+                    Volver
+
+                </button>
+
+                <div class="cards">
+
+                    <div class="card"
+                         onclick="openVideo(
+                        'https://www.youtube.com/embed/1eTNHiH0AEw',
+                        'OPENERP',
+                        'Pregunta 1'
+                        )">
+
+                        <i class="fas fa-question-circle"></i>
+
+                        <h3>¿ Qué debe tener en cuenta el contratista para realizar correctamente el trámite de paz y salvo al finalizar su contrato con el IDU?</h3>
+
+                    </div>
+
+                    <div class="card"
+                         onclick="openVideo(
+                        'https://www.youtube.com/embed/UC069uDO1jc',
+                        'OPENERP',
+                        'Pregunta 2'
+                        )">
+
+                        <i class="fas fa-question-circle"></i>
+
+                        <h3>¿ Qué debe hacer el contratista del IDU cuando requiera solicitar la suspensión, cesión o terminación anticipada de su contrato?</h3>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- MODAL -->
+
+    <div id="videoModal">
+
+        <div class="modal-box">
+
+            <button id="cerrarModal">
+                ×
+            </button>
+
+            <iframe id="videoFrame"
+            
+                    allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </div>
+
+    <script src="JS/script.js"></script>
+
+</body>
+
+</html>

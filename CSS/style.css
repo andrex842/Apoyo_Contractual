@@ -1,0 +1,423 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#eef3fb;
+    overflow-x:hidden;
+}
+
+/*==================================
+SPLASH
+==================================*/
+
+#splash{
+    position:fixed;
+    inset:0;
+    background:#A6B517;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+    color:white;
+}
+
+.splash-content{
+    text-align:center;
+}
+
+.parrafo_1{
+    font-size:clamp(.5rem,2vw,2rem);
+    color:#fdf910;
+}
+
+.parrafo_2{
+    font-size:clamp(2rem,5vw,4rem);
+    color:#4e3726;
+    font-weight:bold;
+}
+
+.parrafo_3{
+    font-size:clamp(.5rem,2vw,2rem);
+    color:#4e3726;
+    font-weight:bold;
+}
+
+.logo{
+    width:680px;
+    max-width:90%;
+}
+
+/*==================================
+LAYOUT
+==================================*/
+
+.contenedor{
+    display:flex;
+    min-height:100vh;
+}
+
+.sidebar{
+
+    width:300px;
+
+    background:#A6B517;
+
+    color:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+}
+
+.parrafo_4{
+    font-size:clamp(.3rem,2vw,1.5rem);
+    color:#F5B221;
+}
+
+.parrafo_5{
+    font-size:clamp(2rem,5vw,4rem);
+    color:#4e3726;
+    font-weight:bold;
+}
+
+.parrafo_6{
+    font-size:clamp(.3rem,2vw,1.5rem);
+    color:#4e3726;
+}
+
+.logo-sidebar{
+    width:120px;
+    margin-top:30px;
+}
+
+.contenido{
+
+    flex:1;
+
+    padding:40px;
+
+}
+
+.contenido h1{
+
+    text-align:center;
+
+    color:#34495e;
+
+    margin-bottom:10px;
+
+}
+
+.contenido>p{
+
+    text-align:center;
+
+    color:#666;
+
+    margin-bottom:35px;
+
+}
+
+/*==================================
+CARDS
+==================================*/
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:25px;
+
+    animation:fade .4s;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:45px 25px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    align-items: center;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.icono-card{
+
+    width:200px;      /* Ajusta el tamaño */
+    height:200px;
+
+    object-fit:contain;
+
+    margin-bottom:20px;
+    align-items: center;
+    text-align: center;
+
+}
+
+.card h3{
+
+    color:#333;
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
+
+/*==================================
+SUBMENUS
+==================================*/
+
+.submenu{
+
+    display:none;
+
+    animation:fade .4s;
+
+}
+
+.submenu.active{
+
+    display:block;
+
+}
+
+/*==================================
+BOTON VOLVER
+==================================*/
+
+.btnVolver{
+
+    border:none;
+
+    background:#A6B517;
+
+    color:white;
+
+    padding:12px 20px;
+
+    border-radius:12px;
+
+    margin-bottom:25px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-size:16px;
+
+}
+
+.btnVolver:hover{
+
+    background:#8c9b12;
+
+}
+
+.btnVolver i{
+
+    margin-right:8px;
+
+}
+
+/*==================================
+MODAL
+==================================*/
+
+#videoModal{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.88);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+}
+
+.modal-box{
+
+    width:90%;
+
+    max-width:1000px;
+
+    position:relative;
+
+    animation:zoom .3s;
+
+}
+
+.modal-box iframe{
+
+    width:100%;
+
+    aspect-ratio:16/9;
+
+    border:none;
+
+    border-radius:18px;
+
+}
+
+#cerrarModal{
+
+    position:absolute;
+
+    right:-15px;
+
+    top:-15px;
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:white;
+
+    cursor:pointer;
+
+    font-size:26px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+
+}
+
+/*==================================
+ANIMACIONES
+==================================*/
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes zoom{
+
+    from{
+
+        transform:scale(.85);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+/*==================================
+RESPONSIVE
+==================================*/
+
+@media(max-width:768px){
+
+    .sidebar{
+
+        display:none;
+
+    }
+
+    .contenido{
+
+        padding:25px;
+
+    }
+
+    .card{
+
+        padding:35px 20px;
+
+    }
+
+    .card i{
+
+        font-size:45px;
+
+    }
+
+    .card h3{
+
+        font-size:18px;
+
+    }
+
+    .logo{
+
+        width:90%;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
