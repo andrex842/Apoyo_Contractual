@@ -28,7 +28,9 @@ SPLASH
 .splash-content{
     text-align:center;
 }
-
+#subtituloPagina{
+    font-weight: bold;
+}
 .parrafo_1{
     font-size:clamp(.5rem,2vw,2rem);
     color:#fdf910;
